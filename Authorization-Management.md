@@ -79,7 +79,7 @@ Authorization: Bearer 57dee02c-e1c2-433c-852f-fe2467afdb9b
 ```
 
 ## Refresh Application Context
-You need to refresh application context to take effect, each time after modifying privileges. Use this api below to refresh context
+You need to refresh application context to take effect privileges changes, each time after modifying privileges. Use this api below to refresh context
 ```
 POST /api/v1/admin/app/context/refresh HTTP/1.1
 Authorization: Bearer c5e3432c-3220-4309-9dde-77130c86f7a4
