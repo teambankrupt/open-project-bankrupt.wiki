@@ -6,7 +6,7 @@
 
 ### For API's
 * User Registration/Authentication
-* User Role Management
+* Dinamic Role and Privilege/Permission Management
 * Profile CRUD
 * OAuth2 for securing API's
 * Phone verification with OTP when registration
