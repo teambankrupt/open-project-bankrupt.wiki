@@ -22,7 +22,7 @@ A User with certain role can have all the privileges inside that role, thus acce
 - privileges (A collection of already created privileges)
 
 Here, set `restricted` to false when creating/updating a role, if you don't want your user to register for that certain role. </br>
-For example, for  a ride sharing app, you may want your user to register for both `Drive` and `User` role, but you don't want them to register for `admin` role.
+For example, for  a ride sharing app, you may want your user to register for both `Driver` and `User` role, but you don't want them to register for `admin` role.
 
 
 #### User
