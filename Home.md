@@ -32,7 +32,7 @@ It's a skeleton project with lots of features implemented by default.
 
 <hr/>
 
-# [Next: Authentication Flow](https://github.com/sayemkcn/Spring-Boot-Featured-Skeleton/wiki/Authentication-Flow)
+# [Next: Customize Basic Configuration](https://github.com/sayemkcn/Spring-Boot-Featured-Skeleton/wiki/Customize-Basic-Configurations)
 
 <hr/>
 
