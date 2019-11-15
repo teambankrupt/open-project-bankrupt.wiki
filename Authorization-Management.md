@@ -14,7 +14,7 @@ It has two Main property and a `Label` for human readability.
 A privilege can be created and maintained by admin users.
 
 #### Roles
-A Role contains a collection of privileges. It can also be consider as a group of privileges. <br/>
+A Role contains a collection of privileges. It can also be considered as a group of privileges. <br/>
 A User with certain role can have all the privileges inside that role, thus access all endpoints defined for those privileges.
 
 - name (Any Unique String, Ex. Admin, Financial Advisor, Monitor)
