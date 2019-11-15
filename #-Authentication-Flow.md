@@ -1,5 +1,9 @@
 There are some basic implemented api's for authentication.
-
+- User Registration API
+- Login API
+- Refresh Token API
+- Password Reset API
+- Change Password API
 
 ## Registration
 You can register your user using either `phone` or `email` authentication method.
