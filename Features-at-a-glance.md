@@ -15,6 +15,7 @@
 * Promotion Management
 
 ### Common
+* Swagger Documentation
 * Email configuration for sending Emails
 * SMS service configuration for sending SMS
 * Exception Handling
