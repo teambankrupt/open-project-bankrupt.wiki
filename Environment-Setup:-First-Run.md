@@ -34,6 +34,9 @@ ALTER schema vfs OWNER TO "demouser";
 
 CREATE SCHEMA IF NOT EXISTS  core_web;
 ALTER schema auth OWNER TO "demouser";
+
+CREATE SCHEMA IF NOT EXISTS  messaging;
+ALTER schema messaging OWNER TO "demouser";
 ```
 
 # MySQL
