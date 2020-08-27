@@ -33,7 +33,7 @@ CREATE SCHEMA IF NOT EXISTS  vfs;
 ALTER schema vfs OWNER TO "demouser";
 
 CREATE SCHEMA IF NOT EXISTS  core_web;
-ALTER schema auth OWNER TO "demouser";
+ALTER schema core_web OWNER TO "demouser";
 
 CREATE SCHEMA IF NOT EXISTS  messaging;
 ALTER schema messaging OWNER TO "demouser";
