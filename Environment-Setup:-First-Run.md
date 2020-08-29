@@ -69,6 +69,6 @@ Provide your password if needed.
 ```pg_dump -U demouser demodb>demodb_backup.sql```
 
 ### Restore Postgres Database
-```psql -U demodb < demodb_backup.sql```
+```psql -U demouser demodb < demodb_backup.sql```
 
 
