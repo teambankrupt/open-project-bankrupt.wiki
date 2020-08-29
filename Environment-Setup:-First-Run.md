@@ -60,3 +60,17 @@ Provide your password if needed.
 ```GRANT ALL PRIVILEGES ON * . * TO 'demouser'@'localhost';```
 
 ```FLUSH PRIVILEGES;```
+
+
+
+# Extra (For convenience)
+
+### Backup Postgres database
+
+```pg_dump -U demouser demodb>demodb_backup.sql
+
+### Restore Postgres Database
+
+```psql -U demodb < demodb_backup.sql```
+
+
