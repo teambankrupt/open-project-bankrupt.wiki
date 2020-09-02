@@ -1,6 +1,6 @@
 # Clone Project
 
-Clone this project 
+* #### Clone this project 
 
 ```git clone --recursive git@github.com:sayemkcn/Spring-Boot-Featured-Skeleton.git```
 
@@ -10,7 +10,7 @@ If you've already cloned without the ```--recursive``` flag, you need to load th
 
 This will clone all the submodule repositories to your main git repository.
 
-#### * Extra (Information, only use when needed)
+* #### Extra Information (only use when needed)
 Update all submodules to the latest revision
 
 ```
