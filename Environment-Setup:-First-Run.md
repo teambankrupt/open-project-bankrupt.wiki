@@ -1,4 +1,18 @@
-# **Postgres**
+# Clone Project
+
+Clone this project 
+
+```git clone --recursive git@github.com:sayemkcn/Spring-Boot-Featured-Skeleton.git```
+
+If you've already cloned without the ```--recursive``` flag, you need to load the submodules by running
+
+```git submodule update --init --recursive```
+
+This will clone all the submodule repositories to your main git repository.
+
+
+# Database Setup
+## **Postgres**
 
 (In case if you intend to use postgres database) 
 
@@ -39,7 +53,7 @@ CREATE SCHEMA IF NOT EXISTS  messaging;
 ALTER schema messaging OWNER TO "demouser";
 ```
 
-# MySQL
+## MySQL
 
 (In case you intend to use mysql as database)
 
@@ -63,7 +77,7 @@ Provide your password if needed.
 
 
 
-# Extra (For convenience)
+## Extra (For convenience)
 
 ### Backup Postgres database
 ```pg_dump -U demouser demodb>demodb_backup.sql```
