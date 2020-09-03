@@ -33,6 +33,9 @@ git submodule foreach 'git reset --hard HEAD'
 
 Download and install postgres in your computer. add postgres bin folder to your $PATH if necessary.
 
+* #### Switch to postgres user
+```sudo -i -u postgres```
+
 * #### Login to Postgres shell:
 ```psql -U postgres```
 
