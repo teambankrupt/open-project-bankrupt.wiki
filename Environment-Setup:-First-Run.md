@@ -36,6 +36,8 @@ Download and install postgres in your computer. add postgres bin folder to your 
 * #### Switch to postgres user
 ```sudo -i -u postgres```
 
+(if you're on windows you won't need to exec above command.)
+
 * #### Login to Postgres shell:
 ```psql -U postgres```
 
