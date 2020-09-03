@@ -49,29 +49,10 @@ It will ask you for password for that user. Provide it.
 * #### Create User and grant that user access to this database
 ```CREATE USER demouser WITH ENCRYPTED PASSWORD 'demopass';```
 
+```ALTER DATABASE demodb OWNER TO demouser;```
+
 ```GRANT ALL PRIVILEGES ON DATABASE demodb TO demouser;```
 
-* #### Initialize schema's
-
-```
-CREATE SCHEMA IF NOT EXISTS app;
-ALTER schema app OWNER TO "demouser";
-
-CREATE SCHEMA IF NOT EXISTS  acl;
-ALTER schema acl OWNER TO "demouser";
-
-CREATE SCHEMA IF NOT EXISTS  auth;
-ALTER schema auth OWNER TO "demouser";
-
-CREATE SCHEMA IF NOT EXISTS  vfs;
-ALTER schema vfs OWNER TO "demouser";
-
-CREATE SCHEMA IF NOT EXISTS  core_web;
-ALTER schema core_web OWNER TO "demouser";
-
-CREATE SCHEMA IF NOT EXISTS  messaging;
-ALTER schema messaging OWNER TO "demouser";
-```
 
 ## MySQL
 
