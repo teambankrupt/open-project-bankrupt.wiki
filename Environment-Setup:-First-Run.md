@@ -52,6 +52,13 @@ It will ask you for password for that user. Provide it.
 
 ```GRANT ALL PRIVILEGES ON DATABASE demodb TO demouser;```
 
+* #### Import baseline Schema File
+Now, download baseline schema file from here
+
+[baseline.sql](https://raw.githubusercontent.com/teambankrupt/examples/master/baseline.sql)
+
+Import this file in your newly created database
+```psql -U demouser demodb < baseline.sql```
 
 ## MySQL
 
@@ -75,6 +82,9 @@ Provide your password if needed.
 
 ```FLUSH PRIVILEGES;```
 
+Alright, now on ```application.properties``` file, set ddl-auto to update and run this module. It'll automatically generate tables in your database.
+
+But wait, why would you use mysql when you can use postgres 🥇 
 
 ***
 
