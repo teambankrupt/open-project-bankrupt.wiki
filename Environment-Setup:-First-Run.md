@@ -13,10 +13,9 @@ This will clone all the submodule repositories to your main git repository.
 * #### Extra Information (only use when needed)
 Update all submodules to the latest revision
 
-```
-git submodule foreach 'git pull'
-```
-This means you can execute any git command individually for each submodule repo using this ```foreach``` command
+```git submodule update --remote``` or ```git checkout master && git submodule foreach 'git pull'```
+
+You can execute any git command individually for each submodule repo using this ```foreach``` command
 Ex, resetting all submodules to HEAD will be like 
 
 ```
