@@ -2,7 +2,7 @@
 
 * #### Clone this project 
 
-```git clone --recursive git@github.com:sayemkcn/Spring-Boot-Featured-Skeleton.git```
+```git clone --recursive git@github.com:teambankrupt/open-project-bankrupt.git```
 
 If you've already cloned without the ```--recursive``` flag, you need to load the submodules by running
 
