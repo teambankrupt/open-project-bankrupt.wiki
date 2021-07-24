@@ -95,9 +95,9 @@ But wait, why would you use mysql when you can use postgres 🥇
 ## Extra (For convenience)
 
 * #### Backup Postgres database
-```pg_dump -U demouser demodb>demodb_backup.sql```
+```pg_dump -h localhost -U demouser demodb>demodb_backup.sql```
 
 * #### Restore Postgres Database
-```psql -U demouser demodb < demodb_backup.sql```
+```psql -h localhost -U demouser demodb < demodb_backup.sql```
 
 
