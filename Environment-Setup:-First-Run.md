@@ -42,6 +42,9 @@ Download and install postgres in your computer. add postgres bin folder to your 
 
 It will ask you for password for that user. Provide it.
 
+If you are on mac (homebrew)
+```psql postgres```
+
 * #### Create Database
 ```CREATE DATABASE demodb;```
 
