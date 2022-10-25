@@ -66,31 +66,7 @@ Import this file in your newly created database
 
 Now run ```mvn clean install```. it should build the project successfully if everything went okay. 👍 
 
-## MySQL
 
-(In case you intend to use mysql as database)
-
-* #### Login to mysql shell
-
-```mysql -u root -p```
-
-Provide your password if needed.
-
-* #### Create database
-
-```CREATE DATABASE demodb CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;```
-
-* #### Create User and Grant Privilege
-
-```CREATE USER 'demouser'@'localhost' IDENTIFIED BY 'demopass';```
-
-```GRANT ALL PRIVILEGES ON * . * TO 'demouser'@'localhost';```
-
-```FLUSH PRIVILEGES;```
-
-Alright, now on ```application.properties``` file, set ddl-auto to update and run this module. It'll automatically generate tables in your database.
-
-But wait, why would you use mysql when you can use postgres 🥇 
 
 ***
 
