@@ -63,7 +63,7 @@ Now, download baseline schema file from here
 Import this file in your newly created database
 ```psql -U demouser demodb < baseline.sql```
 
-(Basic command is ```psql -h localhost -d demodb -U demouser -p <port> < baseline.sql```)
+(Or if it doesn't work full command is ```psql -h localhost -d demodb -U demouser < baseline.sql```)
 
 
 Now run ```mvn clean install```. it should build the project successfully if everything went okay. 👍 
